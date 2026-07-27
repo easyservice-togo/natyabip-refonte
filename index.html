@@ -1,1108 +1,1216 @@
 <!doctype html>
 <html lang="en">
-    <head>
-        <meta charset="utf-8" />
-        <title>Dashboard | NATYABIP - Multipurpose Admin & Dashboard Template</title>
-        <meta name="viewport" content="width=device-width, initial-scale=1" />
-        <meta name="description" content="NATYABIP is a modern, responsive admin dashboard available on ThemeForest. Ideal for building CRM, CMS, project management tools, and custom web applications with a clean UI, flexible layouts, and rich features." />
-        <meta name="keywords" content="NATYABIP, admin dashboard, ThemeForest, Bootstrap 5 admin, Tailwind CSS, responsive admin, CRM dashboard, CMS admin, web app UI, admin theme, premium admin template" />
-        <meta name="author" content="Coderthemes" />
 
-        <!-- App favicon -->
-        <link rel="shortcut icon" href="assets/images/favicon.ico" />
- <!-- Theme Config Js -->
-<script src="assets/js/config.js"></script>
+<head>
+    <meta charset="utf-8" />
+    <title>Dashboard | NATYABIP - Multipurpose Admin & Dashboard Template</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description"
+        content="NATYABIP is a modern, responsive admin dashboard available on ThemeForest. Ideal for building CRM, CMS, project management tools, and custom web applications with a clean UI, flexible layouts, and rich features." />
+    <meta name="keywords"
+        content="NATYABIP, admin dashboard, ThemeForest, Bootstrap 5 admin, Tailwind CSS, responsive admin, CRM dashboard, CMS admin, web app UI, admin theme, premium admin template" />
+    <meta name="author" content="Coderthemes" />
 
-<!-- Vendor css -->
-<link href="assets/css/vendors.min.css" rel="stylesheet" type="text/css" />
+    <!-- App favicon -->
+    <link rel="shortcut icon" href="assets/images/favicon.ico" />
+    <!-- Theme Config Js -->
+    <script src="assets/js/config.js"></script>
 
-<!-- App css -->
-<link id="app-style" href="assets/css/app.min.css" rel="stylesheet" type="text/css" />
+    <!-- Vendor css -->
+    <link href="assets/css/vendors.min.css" rel="stylesheet" type="text/css" />
 
-    </head>
+    <!-- App css -->
+    <link id="app-style" href="assets/css/app.min.css" rel="stylesheet" type="text/css" />
 
-    <body>
-        <!-- Begin page -->
-        <div class="wrapper">
-            <header class="app-topbar">
-                <div class="container-fluid topbar-menu">
-                    <div class="d-flex align-items-center gap-2">
-                        <!-- Topbar Brand Logo -->
-                        <div class="logo-topbar">
-                            <!-- Logo light -->
-                            <a href="index.html" class="logo-light">
-                                <span class="logo-lg">
-                                    <img src="assets/images/logo2.png" alt="logo" />
-                                </span>
-                                <span class="logo-sm">
-                                    <img src="assets/images/logo2.png" alt="small logo" />
-                                </span>
-                            </a>
+</head>
 
-                            <!-- Logo Dark -->
-                            <a href="index.html" class="logo-dark">
-                                <span class="logo-lg">
-                                    <img src="assets/images/logo2.png" alt="dark logo" />
-                                </span>
-                                <span class="logo-sm">
-                                    <img src="assets/images/logo2.png" alt="small logo" />
-                                </span>
-                            </a>
-                        </div>
+<body>
+    <!-- Begin page -->
+    <div class="wrapper">
+        <header class="app-topbar">
+            <div class="container-fluid topbar-menu">
+                <div class="d-flex align-items-center gap-2">
+                    <!-- Topbar Brand Logo -->
+                    <div class="logo-topbar">
+                        <!-- Logo light -->
+                        <a href="index.html" class="logo-light">
+                            <span class="logo-lg">
+                                <img src="assets/images/logo2.png" alt="logo" />
+                            </span>
+                            <span class="logo-sm">
+                                <img src="assets/images/logo2.png" alt="small logo" />
+                            </span>
+                        </a>
 
-                        <!-- Sidebar Menu Toggle Button -->
-                        <button class="sidenav-toggle-button btn btn-default btn-icon">
-                            <i data-lucide="menu"></i>
-                        </button>
-
-                        <!-- Horizontal Menu Toggle Button -->
-                        <button class="topnav-toggle-button px-2" data-bs-toggle="collapse" data-bs-target="#topnav-menu">
-                            <i data-lucide="menu"></i>
-                        </button>
-
-                     
+                        <!-- Logo Dark -->
+                        <a href="index.html" class="logo-dark">
+                            <span class="logo-lg">
+                                <img src="assets/images/logo2.png" alt="dark logo" />
+                            </span>
+                            <span class="logo-sm">
+                                <img src="assets/images/logo2.png" alt="small logo" />
+                            </span>
+                        </a>
                     </div>
 
-                    <div class="d-flex align-items-center gap-2">
-                        
+                    <!-- Sidebar Menu Toggle Button -->
+                    <button class="sidenav-toggle-button btn btn-default btn-icon">
+                        <i data-lucide="menu"></i>
+                    </button>
 
-                        <div id="theme-dropdown" class="topbar-item d-none d-sm-flex">
-                            <div class="dropdown">
-                                <button class="topbar-link" data-bs-toggle="dropdown" type="button" aria-haspopup="false" aria-expanded="false">
-                                    <i data-lucide="sun" class="topbar-link-icon d-none" id="theme-icon-light"></i>
-                                    <i data-lucide="moon" class="topbar-link-icon d-none" id="theme-icon-dark"></i>
-                                    <i data-lucide="sun-moon" class="topbar-link-icon d-none" id="theme-icon-system"></i>
-                                </button>
-                                <div class="dropdown-menu dropdown-menu-end" data-thememode="dropdown">
-                                    <label class="dropdown-item cursor-pointer">
-                                        <input class="form-check-input" type="radio" name="data-bs-theme" value="light" style="display: none" />
-                                        <i data-lucide="sun" class="align-middle me-1 fs-16"></i>
-                                        <span class="align-middle">Light</span>
-                                    </label>
-                                    <label class="dropdown-item cursor-pointer">
-                                        <input class="form-check-input" type="radio" name="data-bs-theme" value="dark" style="display: none" />
-                                        <i data-lucide="moon" class="align-middle me-1 fs-16"></i>
-                                        <span class="align-middle">Dark</span>
-                                    </label>
-                                    <label class="dropdown-item cursor-pointer">
-                                        <input class="form-check-input" type="radio" name="data-bs-theme" value="system" style="display: none" />
-                                        <i data-lucide="sun-moon" class="align-middle me-1 fs-16"></i>
-                                        <span class="align-middle">System</span>
-                                    </label>
-                                </div>
-                                <!-- end dropdown-menu-->
+                    <!-- Horizontal Menu Toggle Button -->
+                    <button class="topnav-toggle-button px-2" data-bs-toggle="collapse" data-bs-target="#topnav-menu">
+                        <i data-lucide="menu"></i>
+                    </button>
+
+                    <div id="loot-box" class="topbar-item d-none d-xl-flex">
+
+                        <!-- end dropdown-->
+                    </div>
+
+                </div>
+
+                <div class="d-flex align-items-center gap-2">
+
+                    <div id="theme-dropdown" class="topbar-item d-none d-sm-flex">
+                        <div class="dropdown">
+                            <button class="topbar-link" data-bs-toggle="dropdown" type="button" aria-haspopup="false"
+                                aria-expanded="false">
+                                <i data-lucide="sun" class="topbar-link-icon d-none" id="theme-icon-light"></i>
+                                <i data-lucide="moon" class="topbar-link-icon d-none" id="theme-icon-dark"></i>
+                                <i data-lucide="sun-moon" class="topbar-link-icon d-none" id="theme-icon-system"></i>
+                            </button>
+                            <div class="dropdown-menu dropdown-menu-end" data-thememode="dropdown">
+                                <label class="dropdown-item cursor-pointer">
+                                    <input class="form-check-input" type="radio" name="data-bs-theme" value="light"
+                                        style="display: none" />
+                                    <i data-lucide="sun" class="align-middle me-1 fs-16"></i>
+                                    <span class="align-middle">Light</span>
+                                </label>
+                                <label class="dropdown-item cursor-pointer">
+                                    <input class="form-check-input" type="radio" name="data-bs-theme" value="dark"
+                                        style="display: none" />
+                                    <i data-lucide="moon" class="align-middle me-1 fs-16"></i>
+                                    <span class="align-middle">Dark</span>
+                                </label>
+                                <label class="dropdown-item cursor-pointer">
+                                    <input class="form-check-input" type="radio" name="data-bs-theme" value="system"
+                                        style="display: none" />
+                                    <i data-lucide="sun-moon" class="align-middle me-1 fs-16"></i>
+                                    <span class="align-middle">System</span>
+                                </label>
                             </div>
-                            <!-- end dropdown-->
+                            <!-- end dropdown-menu-->
                         </div>
+                        <!-- end dropdown-->
+                    </div>
 
 
-                        <div id="notification-dropdown-people" class="topbar-item">
-                            <div class="dropdown">
-                                <button class="topbar-link dropdown-toggle drop-arrow-none" data-bs-toggle="dropdown" type="button" data-bs-auto-close="outside" aria-haspopup="false" aria-expanded="false">
-                                    <i data-lucide="bell" class="topbar-link-icon animate-ring"></i>
-                                    <span class="badge text-bg-danger badge-circle topbar-badge">5</span>
-                                </button>
 
-                                <div class="dropdown-menu p-0 dropdown-menu-end dropdown-menu-lg">
-                                    <div class="px-3 py-2 border-bottom">
-                                        <div class="row align-items-center">
-                                            <div class="col">
-                                                <h6 class="m-0 fs-md fw-semibold">Notifications</h6>
-                                            </div>
-                                            <div class="col text-end">
-                                                <a href="#!" class="badge badge-soft-success badge-label py-1">07 Notifications</a>
-                                            </div>
-                                        </div>
-                                    </div>
+                    <div id="notification-dropdown-people" class="topbar-item">
+                        <div class="dropdown">
+                            <button class="topbar-link dropdown-toggle drop-arrow-none" data-bs-toggle="dropdown"
+                                type="button" data-bs-auto-close="outside" aria-haspopup="false" aria-expanded="false">
+                                <i data-lucide="bell" class="topbar-link-icon animate-ring"></i>
+                                <span class="badge text-bg-danger badge-circle topbar-badge">5</span>
+                            </button>
 
-                                    <div style="max-height: 300px" data-simplebar="">
-                                        <!-- Notification 1 -->                                 
-                                    </div>
+                            <div class="dropdown-menu p-0 dropdown-menu-end dropdown-menu-lg">
+                                <div class="px-3 py-2 border-bottom d-none d-lg-block">
+    <div class="row align-items-center">
+        <div class="col">
+            <h6 class="m-0 fs-md fw-semibold">Notifications</h6>
+        </div>
 
-                                    <!-- All-->
-                                    <a href="javascript:void(0);" class="dropdown-item text-center text-reset text-decoration-underline link-offset-2 fw-bold notify-item border-top border-light py-2">Read All Messages</a>
-                                </div>
-                                <!-- End dropdown-menu -->
+        <div class="col text-end">
+            <a href="#!" class="badge badge-soft-success badge-label py-1">
+                07 Notifications
+            </a>
+        </div>
+    </div>
+</div>
+
+                                <!-- All-->
+                                <a href="javascript:void(0);"
+                                    class="dropdown-item text-center text-reset text-decoration-underline link-offset-2 fw-bold notify-item border-top border-light py-2">Read
+                                    All Messages</a>
                             </div>
-                            <!-- end dropdown-->
+                            <!-- End dropdown-menu -->
                         </div>
+                        <!-- end dropdown-->
+                    </div>
 
-                        <div id="fullscreen-toggler" class="topbar-item d-none d-md-flex">
-                            <button class="topbar-link" type="button" data-toggle="fullscreen">
-                                <i data-lucide="maximize" class="topbar-link-icon"></i>
-                                <i data-lucide="minimize" class="topbar-link-icon d-none"></i>
+                    <div id="fullscreen-toggler" class="topbar-item d-none d-md-flex">
+                        <button class="topbar-link" type="button" data-toggle="fullscreen">
+                            <i data-lucide="maximize" class="topbar-link-icon"></i>
+                            <i data-lucide="minimize" class="topbar-link-icon d-none"></i>
+                        </button>
+                    </div>
+
+
+                    <div id="language-selector-rounded" class="topbar-item">
+                        <div class="dropdown">
+                            <button class="topbar-link fw-bold" data-bs-toggle="dropdown" type="button"
+                                aria-haspopup="false" aria-expanded="false">
+                                <img src="assets/images/flags/france.svg" alt="user-image" class="rounded-circle me-2"
+                                    height="18" id="selected-language-image" />
+                                <span id="selected-language-code">FR</span>
+                            </button>
+                            <div class="dropdown-menu dropdown-menu-end">
+                                <a href="javascript:void(0);" class="dropdown-item" data-translator-lang="fr"
+                                    title="French">
+                                    <img src="assets/images/flags/france.svg" alt="French" class="me-1 rounded-circle"
+                                        height="18" data-translator-image="" />
+                                    <span class="align-middle">Français</span>
+                                </a>
+
+                                <a href="javascript:void(0);" class="dropdown-item" data-translator-lang="en"
+                                    title="English">
+                                    <img src="assets/images/flags/us.svg" alt="English" class="me-1 rounded-circle"
+                                        height="18" data-translator-image="" />
+                                    <span class="align-middle">English</span>
+                                </a>
+                            </div>
+                            <!-- end dropdown-menu-->
+                        </div>
+                        <!-- end dropdown-->
+                    </div>
+
+                    <div class="topbar-item d-none d-lg-flex me-3">
+                        <div class="topbar-link d-flex align-items-center gap-2">
+                            <span class="text-muted">Solde :</span>
+
+                            <strong class="text-white">
+                                3 300 000 FCFA
+                            </strong>
+
+                            <button class="btn btn-sm p-1" style="background:#fd7e14;color:#fff" title="Actualiser">
+                                <i data-lucide="refresh-cw"></i>
                             </button>
                         </div>
-
-                        <div id="language-selector-rounded" class="topbar-item">
-                            <div class="dropdown">
-                                <button class="topbar-link fw-bold" data-bs-toggle="dropdown" type="button" aria-haspopup="false" aria-expanded="false">
-                                    <img src="assets/images/flags/france.svg" alt="user-image" class="rounded-circle me-2" height="18" id="selected-language-image" />
-                                    <span id="selected-language-code">FR</span>
-                                </button>
-
-                                <div class="dropdown-menu dropdown-menu-end">
-                                     <a href="javascript:void(0);" class="dropdown-item" data-translator-lang="fr" title="French">
-                                        <img src="assets/images/flags/france.svg" alt="French" class="me-1 rounded-circle" height="18" data-translator-image="" />
-                                        <span class="align-middle">Français</span>
-                                    </a>
-
-                                    <a href="javascript:void(0);" class="dropdown-item" data-translator-lang="en" title="English">
-                                        <img src="assets/images/flags/us.svg" alt="English" class="me-1 rounded-circle" height="18" data-translator-image="" />
-                                        <span class="align-middle">English</span>
-                                    </a>
-                                </div>
-                                <!-- end dropdown-menu-->
-                            </div>
-                            <!-- end dropdown-->
-                        </div>
-
-                         <div id="fullscreen-toggler" class="topbar-item d-none d-md-flex">
-                        <div class="topbar-link d-flex align-items-center gap-2">
-
-        
-
-  <div class="topbar-link d-flex align-items-center w-100">
-    <div class="d-flex align-items-center gap-2">
-        <span class="text-muted">Solde :</span>
-        <strong>3 300 000 FCFA</strong>
-    </div>
-
-    <button class="btn btn-sm p-1 ms-2" style="background: #fd7e14; color:#fff" title="Actualiser">
-        <i data-lucide="refresh-cw"></i>
-    </button>
-</div>
-                        <div id="simple-user-dropdown" class="topbar-item nav-user">
-                            <div class="dropdown">
-                                <a class="topbar-link dropdown-toggle drop-arrow-none px-2" data-bs-toggle="dropdown" href="#!" aria-haspopup="false" aria-expanded="false">
-                                    <img src="assets/images/users/user-1.jpg" width="32" class="rounded-circle me-lg-2 d-flex" alt="user-image" />
-                                    <div class="d-lg-flex align-items-center gap-1 d-none">
-                                        <h5 class="my-0">Geneva K.</h5>
-                                        <i data-lucide="chevron-down" class="align-middle"></i>
-                                    </div>
-                                </a>
-                                <div class="dropdown-menu dropdown-menu-end">
-                                    <!-- Header -->
-                                    <div class="dropdown-header noti-title">
-                                        <h6 class="text-overflow m-0">Welcome back!</h6>
-                                    </div>
-
-                                    <!-- My Profile -->
-                                    <a href="#!" class="dropdown-item">
-                                        <i data-lucide="circle-user-round" class="me-1 fs-lg align-middle"></i>
-                                        <span class="align-middle">Profile</span>
-                                    </a>
-                                    <!-- Settings -->
-                                    <a href="javascript:void(0);" class="dropdown-item">
-                                        <i data-lucide="bolt" class="me-1 fs-lg align-middle"></i>
-                                        <span class="align-middle">Account Settings</span>
-                                    </a>
-
-                                    <!-- Divider -->
-                                    <div class="dropdown-divider"></div>
-
-                                    <!-- Logout -->
-                                    <a href="javascript:void(0);" class="dropdown-item text-danger fw-semibold">
-                                        <i data-lucide="log-out" class="me-1 fs-lg align-middle"></i>
-                                        <span class="align-middle">Log Out</span>
-                                    </a>
-                                </div>
-                            </div>
-                        </div>
                     </div>
-                </div>
-            </header>
-            <!-- Topbar End -->
 
-            <div class="modal fade" id="searchModal" tabindex="-1" role="dialog" aria-labelledby="searchModalLabel" aria-hidden="true">
-                <div class="modal-dialog modal-lg">
-                    <div class="modal-content bg-transparent">
-                        <form>
-                            <div class="card mb-1">
-                                <div class="px-3 py-2 d-flex flex-row align-items-center" id="top-search">
-                                    <i data-lucide="search" class="fs-22"></i>
-                                    <input type="search" class="form-control border-0" id="search-modal-input" placeholder="Search for actions, people," />
-                                    <button type="submit" class="btn p-0" data-bs-dismiss="modal" aria-label="Close">[esc]</button>
+
+                    <div id="simple-user-dropdown" class="topbar-item nav-user">
+                        <div class="dropdown">
+                            <a class="topbar-link dropdown-toggle drop-arrow-none px-2" data-bs-toggle="dropdown"
+                                href="#!" aria-haspopup="false" aria-expanded="false">
+                                <img src="assets/images/users/user-1.jpg" width="32"
+                                    class="rounded-circle me-lg-2 d-flex" alt="user-image" />
+                                <div class="d-lg-flex align-items-center gap-1 d-none">
+                                    <h5 class="my-0">Geneva K.</h5>
+                                    <i data-lucide="chevron-down" class="align-middle"></i>
                                 </div>
+                            </a>
+                            <div class="dropdown-menu dropdown-menu-end">
+                                <!-- Header -->
+                                <div class="dropdown-header noti-title">
+                                    <h6 class="text-overflow m-0">Welcome back!</h6>
+                                </div>
+
+                                <!-- My Profile -->
+                                <a href="#!" class="dropdown-item">
+                                    <i data-lucide="circle-user-round" class="me-1 fs-lg align-middle"></i>
+                                    <span class="align-middle">Profile</span>
+                                </a>
+
+                                <!-- Notifications -->
+                                <a href="javascript:void(0);" class="dropdown-item">
+                                    <i data-lucide="bell-ring" class="me-1 fs-lg align-middle"></i>
+                                    <span class="align-middle">Notifications</span>
+                                </a>
+
+                                <!-- Divider -->
+                                <div class="dropdown-divider"></div>
+
+                                <!-- Logout -->
+                                <a href="javascript:void(0);" class="dropdown-item text-danger fw-semibold">
+                                    <i data-lucide="log-out" class="me-1 fs-lg align-middle"></i>
+                                    <span class="align-middle">Log Out</span>
+                                </a>
                             </div>
-                        </form>
+                        </div>
                     </div>
                 </div>
             </div>
- <div class="sidenav-menu">
-    <!-- Brand Logo -->
-    <a href="index.html" class="logo">
-        <span class="logo logo-light">
-            <span class="logo-lg"><img src="assets/images/logo2.png" style="width: 120px; height:60px" alt="logo" /></span>
-            <span class="logo-sm"><img src="assets/images/logo2.png" style="width: 70px; height:50px" alt="small logo" /></span>
-        </span>
+        </header>
+        <!-- Topbar End -->
 
-        <span class="logo logo-dark">
-            <span class="logo-lg"><img src="assets/images/logo2.png" style="width: 120px; height:60px" alt="dark logo" /></span>
-            <span class="logo-sm"><img src="assets/images/logo2.png" style="width: 70px; height:50px" alt="small logo" /></span>
-        </span>
-    </a>
-
-    <!-- Sidebar Hover Menu Toggle Button -->
-    <button class="button-on-hover">
-        <span class="btn-on-hover-icon"></span>
-    </button>
-
-    <!-- Full Sidebar Menu Close Button -->
-    <button class="button-close-offcanvas">
-        <i data-lucide="menu" class="align-middle"></i>
-    </button>
-
-    <div class="scrollbar" data-simplebar="">
-        <div id="user-profile-settings" class="sidenav-user" style="background: url(assets/images/user-bg-pattern.svg)">
-            <div class="d-flex justify-content-between align-items-center">
-                <div>
-                    <a href="#!" class="link-reset">
-                        <img src="assets/images/users/user-1.jpg" alt="user-image" class="rounded-circle mb-2 avatar-md" />
-                        <span class="sidenav-user-name fw-bold">Geneva K.</span>
-                        <span class="fs-12 fw-semibold" data-lang="user-role">Art Director</span>
-                    </a>
-                </div>
-                <div>
-                    <a class="dropdown-toggle drop-arrow-none link-reset sidenav-user-set-icon" data-bs-toggle="dropdown" data-bs-offset="0,12" href="#!" aria-haspopup="false" aria-expanded="false">
-                        <i data-lucide="settings" class="fs-24 align-middle ms-1"></i>
-                    </a>
-
-                    <div class="dropdown-menu">
-                        <!-- Header -->
-                        <div class="dropdown-header noti-title">
-                            <h6 class="text-overflow m-0">Welcome back!</h6>
+        <div class="modal fade" id="searchModal" tabindex="-1" role="dialog" aria-labelledby="searchModalLabel"
+            aria-hidden="true">
+            <div class="modal-dialog modal-lg">
+                <div class="modal-content bg-transparent">
+                    <form>
+                        <div class="card mb-1">
+                            <div class="px-3 py-2 d-flex flex-row align-items-center" id="top-search">
+                                <i data-lucide="search" class="fs-22"></i>
+                                <input type="search" class="form-control border-0" id="search-modal-input"
+                                    placeholder="Search for actions, people," />
+                                <button type="submit" class="btn p-0" data-bs-dismiss="modal"
+                                    aria-label="Close">[esc]</button>
+                            </div>
                         </div>
-
-                        <!-- My Profile -->
-                        <a href="#!" class="dropdown-item">
-                            <i data-lucide="circle-user-round" class="me-1 fs-lg align-middle"></i>
-                            <span class="align-middle">Profile</span>
-                        </a>
-
-                        <!-- Settings -->
-                        <a href="javascript:void(0);" class="dropdown-item">
-                            <i data-lucide="bolt" class="me-1 fs-lg align-middle"></i>
-                            <span class="align-middle">Account Settings</span>
-                        </a>
-
-                        <!-- Lock -->
-                        <a href="auth-lock-screen.html" class="dropdown-item">
-                            <i data-lucide="lock-keyhole" class="me-1 fs-lg align-middle"></i>
-                            <span class="align-middle">Lock Screen</span>
-                        </a>
-
-                        <!-- Logout -->
-                        <a href="javascript:void(0);" class="dropdown-item text-danger fw-semibold">
-                            <i data-lucide="log-out" class="me-1 fs-lg align-middle"></i>
-                            <span class="align-middle">Log Out</span>
-                        </a>
-                    </div>
+                    </form>
                 </div>
             </div>
         </div>
 
-        <!--- Sidenav Menu -->
-        <div id="sidenav-menu">
-            <ul class="side-nav">
-                <li class="side-nav-title mt-2" data-lang="main">Main</li>
-                <li class="side-nav-item">
-                    <a data-bs-toggle="collapse" href="#dashboards" aria-expanded="false" aria-controls="dashboards" class="side-nav-link">
-                        <span class="menu-icon"><i data-lucide="layout-dashboard"></i></span>
-                        <span class="menu-text" data-lang="dashboards">Dashboards</span>
-                    </a>
-                   
-                </li>
-                <li class="side-nav-title mt-2" data-lang="Opérations">Opérations</li>
-                <li class="side-nav-item">
-                    <a data-bs-toggle="collapse" href="#ecommerce" aria-expanded="false" aria-controls="comptes" class="side-nav-link">
-                        <span class="menu-icon"><i data-lucide="shopping-basket"></i></span>
-                        <span class="menu-text" data-lang="comptes">Comptes</span>
-                        <span class="menu-arrow"></span>
-                    </a>
-                    <div class="collapse" id="ecommerce">
-                        <ul class="sub-menu">
-                            <li class="side-nav-item">
-                                <a data-bs-toggle="collapse" href="#products" aria-expanded="false" aria-controls="historique balance" class="side-nav-link">
-                                    <span class="menu-text" data-lang="historique balance">historique balance</span>
-                                   
-                                </a>
-                               
-                            </li>
-                            <li class="side-nav-item">
-                                <a href="apps-ecommerce-categories.html" class="side-nav-link">
-                                    <span class="menu-text" data-lang="solde">Solde</span>
-                                </a>
-                            </li>
-                            <li class="side-nav-item">
-                                <a data-bs-toggle="collapse" href="#orders" aria-expanded="false" aria-controls="Relevé" class="side-nav-link">
-                                    <span class="menu-text" data-lang="Relevé">Relevé</span>
-                                </a>
-                               
-                            </li>
-                            <li class="side-nav-item">
-                                <a href="apps-ecommerce-customers.html" class="side-nav-link">
-                                    <span class="menu-text" data-lang="Epéditeur">Epéditeur</span>
-                                </a>
-                            </li>
+        <div class="sidenav-menu">
+            <!-- Brand Logo -->
+            <a href="index.html" class="logo">
+                <span class="logo logo-light">
+                    <span class="logo-lg"><img src="assets/images/logo2.png" style="width: 120px; height:60px"
+                            alt="logo" /></span>
+                    <span class="logo-sm"><img src="assets/images/logo2.png" style="width: 70px; height:50px"
+                            alt="small logo" /></span>
+                </span>
 
-                        </ul>
+                <span class="logo logo-dark">
+                    <span class="logo-lg"><img src="assets/images/logo2.png" style="width: 120px; height:60px"
+                            alt="dark logo" /></span>
+                    <span class="logo-sm"><img src="assets/images/logo2.png" style="width: 70px; height:50px"
+                            alt="small logo" /></span>
+                </span>
+            </a>
+
+            <!-- Sidebar Hover Menu Toggle Button -->
+            <button class="button-on-hover">
+                <span class="btn-on-hover-icon"></span>
+            </button>
+
+            <!-- Full Sidebar Menu Close Button -->
+            <button class="button-close-offcanvas">
+                <i data-lucide="menu" class="align-middle"></i>
+            </button>
+
+            <div class="scrollbar" data-simplebar="">
+                <div id="user-profile-settings" class="sidenav-user"
+                    style="background: url(assets/images/user-bg-pattern.svg)">
+                    <div class="d-flex justify-content-between align-items-center">
+                        <div>
+                            <a href="#!" class="link-reset">
+                                <img src="assets/images/users/user-1.jpg" alt="user-image"
+                                    class="rounded-circle mb-2 avatar-md" />
+                                <span class="sidenav-user-name fw-bold">Geneva K.</span>
+                                <span class="fs-12 fw-semibold" data-lang="user-role">Art Director</span>
+                            </a>
+                        </div>
+                        <div>
+                            <a class="dropdown-toggle drop-arrow-none link-reset sidenav-user-set-icon"
+                                data-bs-toggle="dropdown" data-bs-offset="0,12" href="#!" aria-haspopup="false"
+                                aria-expanded="false">
+                                <i data-lucide="settings" class="fs-24 align-middle ms-1"></i>
+                            </a>
+
+                            <div class="dropdown-menu">
+                                <!-- Header -->
+                                <div class="dropdown-header noti-title">
+                                    <h6 class="text-overflow m-0">Welcome back!</h6>
+                                </div>
+
+                                <!-- My Profile -->
+                                <a href="#!" class="dropdown-item">
+                                    <i data-lucide="circle-user-round" class="me-1 fs-lg align-middle"></i>
+                                    <span class="align-middle">Profile</span>
+                                </a>
+
+                                <!-- Settings -->
+                                <a href="javascript:void(0);" class="dropdown-item">
+                                    <i data-lucide="bolt" class="me-1 fs-lg align-middle"></i>
+                                    <span class="align-middle">Account Settings</span>
+                                </a>
+
+                                <!-- Lock -->
+                                <a href="auth-lock-screen.html" class="dropdown-item">
+                                    <i data-lucide="lock-keyhole" class="me-1 fs-lg align-middle"></i>
+                                    <span class="align-middle">Lock Screen</span>
+                                </a>
+
+                                <!-- Logout -->
+                                <a href="javascript:void(0);" class="dropdown-item text-danger fw-semibold">
+                                    <i data-lucide="log-out" class="me-1 fs-lg align-middle"></i>
+                                    <span class="align-middle">Log Out</span>
+                                </a>
+                            </div>
+                        </div>
                     </div>
-                </li>
-                <li class="side-nav-item">
-                    <a data-bs-toggle="collapse" href="#crm" aria-expanded="false" aria-controls="crm" class="side-nav-link">
-                        <span class="menu-icon"><i data-lucide="handshake"></i></span>
-                        <span class="menu-text" data-lang="Transaction">Transaction</span>
-                        <span class="menu-arrow"></span>
-                    </a>
-                    <div class="collapse" id="crm">
-                        <ul class="sub-menu">
-                            <li class="side-nav-item">
-                                <a href="apps-crm-contacts.html" class="side-nav-link">
-                                    <span class="menu-text" data-lang="Transfert">Transfert</span>
-                                </a>
-                            </li>
-                        </ul>
-                    </div>
-                </li>
-               
-                <li class="side-nav-item">
-                    <a data-bs-toggle="collapse" href="#users" aria-expanded="false" aria-controls="users" class="side-nav-link">
-                        <span class="menu-icon"><i data-lucide="users"></i></span>
-                        <span class="menu-text" data-lang="Traitement SMS">Traitement SMS</span>
-                        <span class="menu-arrow"></span>
-                    </a>
-                    <div class="collapse" id="users">
-                        <ul class="sub-menu">
-                            <li class="side-nav-item">
-                                <a href="apps-users-contacts.html" class="side-nav-link">
-                                    <span class="menu-text" data-lang="Envoie simple">Envoie simple</span>
-                                </a>
-                            </li>
-                        </ul>
-                    </div>
-                </li>
-               
-                <li class="side-nav-item">
-                    <a data-bs-toggle="collapse" href="#invoice" aria-expanded="false" aria-controls="invoice" class="side-nav-link">
-                        <span class="menu-icon"><i data-lucide="receipt-text"></i></span>
-                        <span class="menu-text" data-lang="Rapports">Rapports</span>
-                        <span class="menu-arrow"></span>
-                    </a>
-                    <div class="collapse" id="invoice">
-                        <ul class="sub-menu">
-                            <li class="side-nav-item">
-                                <a href="apps-invoice-list.html" class="side-nav-link">
-                                    <span class="menu-text" data-lang="Rapport sur SMS">Rapport sur SMS</span>
-                                </a>
-                            </li>
-                            <li class="side-nav-item">
-                                <a href="apps-invoice-details.html" class="side-nav-link">
-                                    <span class="menu-text" data-lang="Situation journalière">Situation journalière</span>
-                                </a>
-                            </li>
-                        </ul>
-                    </div>
-                </li>
-               
-                <li class="side-nav-item">
-                    <a data-bs-toggle="collapse" href="#support-center" aria-expanded="false" aria-controls="support-center" class="side-nav-link">
-                        <span class="menu-icon"><i data-lucide="headset"></i></span>
-                        <span class="menu-text" data-lang="Carnet d'adresse">Carnet d'adresse</span>
-                        <span class="menu-arrow"></span>
-                    </a>
-                    <div class="collapse" id="support-center">
-                        <ul class="sub-menu">
-                            <li class="side-nav-item">
-                                <a href="apps-ticket-list.html" class="side-nav-link">
-                                    <span class="menu-text" data-lang="Ajouter un contact">Ajouter un contact</span>
-                                </a>
-                            </li>
-                            <li class="side-nav-item">
-                                <a href="apps-ticket-details.html" class="side-nav-link">
-                                    <span class="menu-text" data-lang="Nouvelle categories">Nouvelle categories</span>
-                                </a>
-                            </li>
-                            <li class="side-nav-item">
-                                <a href="apps-ticket-create.html" class="side-nav-link">
-                                    <span class="menu-text" data-lang="Liste des categories">Liste des categories</span>
-                                </a>
-                            </li>
-                        </ul>
-                    </div>
-                </li>
-                
-               
-                <li class="side-nav-item">
-                    <a data-bs-toggle="collapse" href="#pages" aria-expanded="false" aria-controls="pages" class="side-nav-link">
-                        <span class="menu-icon"><i data-lucide="book-open-text"></i></span>
-                        <span class="menu-text" data-lang="Campagne">Campagne</span>
-                        <span class="menu-arrow"></span>
-                    </a>
-                    <div class="collapse" id="pages">
-                        <ul class="sub-menu">
-                            <li class="side-nav-item">
-                                <a href="pages-faq.html" class="side-nav-link">
-                                    <span class="menu-text" data-lang="Créer une campagne">Créer une campagne</span>
-                                </a>
-                            </li>
-                            <li class="side-nav-item">
-                                <a href="pages-pricing.html" class="side-nav-link">
-                                    <span class="menu-text" data-lang="Créer les details d'une campagne">Créer les details d'une campagne</span>
-                                </a>
-                            </li>
-                            <li class="side-nav-item">
-                                <a href="pages-empty.html" class="side-nav-link">
-                                    <span class="menu-text" data-lang="Liste des campagnes">Liste des campagnes</span>
-                                </a>
-                            </li>
-                        </ul>
-                    </div>
-                </li>
+                </div>
+
+                <!--- Sidenav Menu -->
+                <div id="sidenav-menu">
+                    <ul class="side-nav">
+                        <li class="side-nav-title mt-2" data-lang="main">Main</li>
+                        <li class="side-nav-item">
+                            <a data-bs-toggle="collapse" href="#dashboards" aria-expanded="false"
+                                aria-controls="dashboards" class="side-nav-link">
+                                <span class="menu-icon"><i data-lucide="layout-dashboard"></i></span>
+                                <span class="menu-text" data-lang="dashboards">Dashboards</span>
+                            </a>
+
+                        </li>
+                        <li class="side-nav-title mt-2" data-lang="Opérations">Opérations</li>
+                        <li class="side-nav-item">
+                            <a data-bs-toggle="collapse" href="#ecommerce" aria-expanded="false" aria-controls="comptes"
+                                class="side-nav-link">
+                                <span class="menu-icon"><i data-lucide="shopping-basket"></i></span>
+                                <span class="menu-text" data-lang="comptes">Comptes</span>
+                                <span class="menu-arrow"></span>
+                            </a>
+                            <div class="collapse" id="ecommerce">
+                                <ul class="sub-menu">
+                                    <li class="side-nav-item">
+                                        <a data-bs-toggle="collapse" href="#products" aria-expanded="false"
+                                            aria-controls="historique balance" class="side-nav-link">
+                                            <span class="menu-text" data-lang="historique balance">historique
+                                                balance</span>
+
+                                        </a>
+
+                                    </li>
+                                    <li class="side-nav-item">
+                                        <a href="apps-ecommerce-categories.html" class="side-nav-link">
+                                            <span class="menu-text" data-lang="solde">Solde</span>
+                                        </a>
+                                    </li>
+                                    <li class="side-nav-item">
+                                        <a data-bs-toggle="collapse" href="#orders" aria-expanded="false"
+                                            aria-controls="Relevé" class="side-nav-link">
+                                            <span class="menu-text" data-lang="Relevé">Relevé</span>
+                                        </a>
+
+                                    </li>
+                                    <li class="side-nav-item">
+                                        <a href="apps-ecommerce-customers.html" class="side-nav-link">
+                                            <span class="menu-text" data-lang="Epéditeur">Epéditeur</span>
+                                        </a>
+                                    </li>
+
+                                </ul>
+                            </div>
+                        </li>
+                        <li class="side-nav-item">
+                            <a data-bs-toggle="collapse" href="#crm" aria-expanded="false" aria-controls="crm"
+                                class="side-nav-link">
+                                <span class="menu-icon"><i data-lucide="handshake"></i></span>
+                                <span class="menu-text" data-lang="Transaction">Transaction</span>
+                                <span class="menu-arrow"></span>
+                            </a>
+                            <div class="collapse" id="crm">
+                                <ul class="sub-menu">
+                                    <li class="side-nav-item">
+                                        <a href="apps-crm-contacts.html" class="side-nav-link">
+                                            <span class="menu-text" data-lang="Transfert">Transfert</span>
+                                        </a>
+                                    </li>
+                                </ul>
+                            </div>
+                        </li>
+
+                        <li class="side-nav-item">
+                            <a data-bs-toggle="collapse" href="#users" aria-expanded="false" aria-controls="users"
+                                class="side-nav-link">
+                                <span class="menu-icon"><i data-lucide="users"></i></span>
+                                <span class="menu-text" data-lang="Traitement SMS">Traitement SMS</span>
+                                <span class="menu-arrow"></span>
+                            </a>
+                            <div class="collapse" id="users">
+                                <ul class="sub-menu">
+                                    <li class="side-nav-item">
+                                        <a href="apps-users-contacts.html" class="side-nav-link">
+                                            <span class="menu-text" data-lang="Envoie simple">Envoie simple</span>
+                                        </a>
+                                    </li>
+                                </ul>
+                            </div>
+                        </li>
+
+                        <li class="side-nav-item">
+                            <a data-bs-toggle="collapse" href="#invoice" aria-expanded="false" aria-controls="invoice"
+                                class="side-nav-link">
+                                <span class="menu-icon"><i data-lucide="receipt-text"></i></span>
+                                <span class="menu-text" data-lang="Rapports">Rapports</span>
+                                <span class="menu-arrow"></span>
+                            </a>
+                            <div class="collapse" id="invoice">
+                                <ul class="sub-menu">
+                                    <li class="side-nav-item">
+                                        <a href="apps-invoice-list.html" class="side-nav-link">
+                                            <span class="menu-text" data-lang="Rapport sur SMS">Rapport sur SMS</span>
+                                        </a>
+                                    </li>
+                                    <li class="side-nav-item">
+                                        <a href="apps-invoice-details.html" class="side-nav-link">
+                                            <span class="menu-text" data-lang="Situation journalière">Situation
+                                                journalière</span>
+                                        </a>
+                                    </li>
+                                </ul>
+                            </div>
+                        </li>
+
+                        <li class="side-nav-item">
+                            <a data-bs-toggle="collapse" href="#support-center" aria-expanded="false"
+                                aria-controls="support-center" class="side-nav-link">
+                                <span class="menu-icon"><i data-lucide="headset"></i></span>
+                                <span class="menu-text" data-lang="Carnet d'adresse">Carnet d'adresse</span>
+                                <span class="menu-arrow"></span>
+                            </a>
+                            <div class="collapse" id="support-center">
+                                <ul class="sub-menu">
+                                    <li class="side-nav-item">
+                                        <a href="apps-ticket-list.html" class="side-nav-link">
+                                            <span class="menu-text" data-lang="Ajouter un contact">Ajouter un
+                                                contact</span>
+                                        </a>
+                                    </li>
+                                    <li class="side-nav-item">
+                                        <a href="apps-ticket-details.html" class="side-nav-link">
+                                            <span class="menu-text" data-lang="Nouvelle categories">Nouvelle
+                                                categories</span>
+                                        </a>
+                                    </li>
+                                    <li class="side-nav-item">
+                                        <a href="apps-ticket-create.html" class="side-nav-link">
+                                            <span class="menu-text" data-lang="Liste des categories">Liste des
+                                                categories</span>
+                                        </a>
+                                    </li>
+                                </ul>
+                            </div>
+                        </li>
 
 
-                 <li class="side-nav-title mt-2" data-lang="Support">Support</li>
+                        <li class="side-nav-item">
+                            <a data-bs-toggle="collapse" href="#pages" aria-expanded="false" aria-controls="pages"
+                                class="side-nav-link">
+                                <span class="menu-icon"><i data-lucide="book-open-text"></i></span>
+                                <span class="menu-text" data-lang="Campagne">Campagne</span>
+                                <span class="menu-arrow"></span>
+                            </a>
+                            <div class="collapse" id="pages">
+                                <ul class="sub-menu">
+                                    <li class="side-nav-item">
+                                        <a href="pages-faq.html" class="side-nav-link">
+                                            <span class="menu-text" data-lang="Créer une campagne">Créer une
+                                                campagne</span>
+                                        </a>
+                                    </li>
+                                    <li class="side-nav-item">
+                                        <a href="pages-pricing.html" class="side-nav-link">
+                                            <span class="menu-text" data-lang="Créer les details d'une campagne">Créer
+                                                les details d'une campagne</span>
+                                        </a>
+                                    </li>
+                                    <li class="side-nav-item">
+                                        <a href="pages-empty.html" class="side-nav-link">
+                                            <span class="menu-text" data-lang="Liste des campagnes">Liste des
+                                                campagnes</span>
+                                        </a>
+                                    </li>
+                                </ul>
+                            </div>
+                        </li>
 
-                <li class="side-nav-item">
-                    <a href="widgets.html" class="side-nav-link">
-                        <span class="menu-icon"><i data-lucide="layers"></i></span>
-                        <span class="menu-text" data-lang="Tarification">Tarification</span>
-                    </a>
-                </li>
 
-             
-                <li class="side-nav-item">
-                    <a href="widgets.html" class="side-nav-link">
-                        <span class="menu-icon"><i data-lucide="layers"></i></span>
-                        <span class="menu-text" data-lang="Docs">Docs</span>
-                    </a>
-                </li>
+                        <li class="side-nav-title mt-2" data-lang="Support">Support</li>
 
-                 <li class="side-nav-item">
-                    <a href="widgets.html" class="side-nav-link">
-                        <span class="menu-icon"><i data-lucide="layers"></i></span>
-                        <span class="menu-text" data-lang="Guide d'utilisation">Guide d'utilisation</span>
-                    </a>
+                        <li class="side-nav-item">
+                            <a href="widgets.html" class="side-nav-link">
+                                <span class="menu-icon"><i data-lucide="layers"></i></span>
+                                <span class="menu-text" data-lang="Tarification">Tarification</span>
+                            </a>
+                        </li>
+
+
+                        <li class="side-nav-item">
+                            <a href="widgets.html" class="side-nav-link">
+                                <span class="menu-icon"><i data-lucide="layers"></i></span>
+                                <span class="menu-text" data-lang="Docs">Docs</span>
+                            </a>
+                        </li>
+
+                        <li class="side-nav-item">
+                            <a href="widgets.html" class="side-nav-link">
+                                <span class="menu-icon"><i data-lucide="layers"></i></span>
+                                <span class="menu-text" data-lang="Guide d'utilisation">Guide d'utilisation</span>
+                            </a>
+                        </li>
+                    </ul>
+                </div>
                 </li>
-                        </ul>
-                    </div>
-                </li>
-            </ul>
+                </ul>
+            </div>
         </div>
     </div>
-</div>
-<!-- Sidenav Menu End -->
+    <!-- Sidenav Menu End -->
 
 
-            <!-- ============================================================== -->
-            <!-- Start Main Content -->
-            <!-- ============================================================== -->
+    <!-- ============================================================== -->
+    <!-- Start Main Content -->
+    <!-- ============================================================== -->
 
-            <div class="content-page">
-                <div class="container-fluid">
-                    <div class="page-title-head d-flex align-items-center">
-                        <div class="flex-grow-1">
-                            <h4 class="page-main-title m-0">Dashboard</h4>
-                        </div>
-
-                        <div class="text-end">
-                            <ol class="breadcrumb m-0 py-0">
-                                <li class="breadcrumb-item"><a href="javascript: void(0);">Dashboards</a></li>
-                                <li class="breadcrumb-item active">eCommerce</li>
-                            </ol>
-                        </div>
-                    </div>
-
-
-                    <div class="row row-cols-xxl-4 row-cols-md-2 row-cols-1">
-                        <!-- Total Sales Widget -->
-                        <div class="col">
-                            <div class="card">
-                                <div class="card-body">
-                                    <div class="d-flex justify-content-between align-items-center">
-                                        <div class="avatar fs-60 avatar-img-size flex-shrink-0">
-                                            <span class="avatar-title bg-primary-subtle text-primary rounded-circle fs-24">
-                                                <i data-lucide="credit-card"></i>
-                                            </span>
-                                        </div>
-                                        <div class="text-end">
-                                            <h3 class="mb-2 fw-normal">$<span data-target="124.7">0</span>K</h3>
-                                            <p class="mb-0 text-muted"><span>Total Sales</span></p>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                        <!-- end col -->
-
-                        <!-- Orders Placed Widget -->
-                        <div class="col">
-                            <div class="card">
-                                <div class="card-body">
-                                    <div class="d-flex justify-content-between align-items-center">
-                                        <div class="avatar fs-60 avatar-img-size flex-shrink-0">
-                                            <span class="avatar-title bg-success-subtle text-success rounded-circle fs-24">
-                                                <i data-lucide="shopping-cart"></i>
-                                            </span>
-                                        </div>
-                                        <div class="text-end">
-                                            <h3 class="mb-2 fw-normal"><span data-target="2358">0</span></h3>
-                                            <p class="mb-0 text-muted"><span>Orders Placed</span></p>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                        <!-- end col -->
-
-                        <!-- Active Customers Widget -->
-                        <div class="col">
-                            <div class="card">
-                                <div class="card-body">
-                                    <div class="d-flex justify-content-between align-items-center">
-                                        <div class="avatar fs-60 avatar-img-size flex-shrink-0">
-                                            <span class="avatar-title bg-info-subtle text-info rounded-circle fs-24">
-                                                <i data-lucide="users"></i>
-                                            </span>
-                                        </div>
-                                        <div class="text-end">
-                                            <h3 class="mb-2 fw-normal"><span data-target="839">0</span></h3>
-                                            <p class="mb-0 text-muted"><span>Active Customers</span></p>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                        <!-- end col -->
-
-                        <!-- Refund Requests Widget -->
-                        <div class="col">
-                            <div class="card">
-                                <div class="card-body">
-                                    <div class="d-flex justify-content-between align-items-center">
-                                        <div class="avatar fs-60 avatar-img-size flex-shrink-0">
-                                            <span class="avatar-title bg-warning-subtle text-warning rounded-circle fs-24">
-                                                <i data-lucide="banknote-arrow-down"></i>
-                                            </span>
-                                        </div>
-                                        <div class="text-end">
-                                            <h3 class="mb-2 fw-normal"><span data-target="41">0</span></h3>
-                                            <p class="mb-0 text-muted"><span>Refund Requests</span></p>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                        <!-- end col -->
-                    </div>
-                    <!-- end row -->
-
-                    <div class="row">
-                        <div class="col-12">
-                            <div class="card">
-                                <div class="card-body p-0">
-                                    <div class="row g-0">
-                                        <div class="col-xxl-3 col-xl-6 order-xl-1 order-xxl-0">
-                                            <div class="p-3 border-end border-dashed">
-                                                <h4 class="card-title mb-0">Total Sales</h4>
-                                                <p class="text-muted fs-xs">You have 21 pending orders awaiting fulfillment.</p>
-
-                                                <div class="row mt-4">
-                                                    <div class="col-lg-12">
-                                                        <div style="height: 300px">
-                                                            <canvas id="multi-pie-chart"></canvas>
-                                                        </div>
-                                                    </div>
-                                                </div>
-                                            </div>
-                                            <!-- end .p-4-->
-                                            <hr class="d-xxl-none border-light m-0" />
-                                        </div>
-                                        <!-- end col-->
-                                        <div class="col-xxl-9 order-xl-3 order-xxl-1">
-                                            <div class="px-4 py-3">
-                                                <div class="d-flex justify-content-between mb-3">
-                                                    <h4 class="card-title">Sales Analytics</h4>
-                                                    <a href="#!" class="link-reset text-decoration-underline fw-semibold link-offset-3">View Reports <i data-lucide="arrow-right"></i></a>
-                                                </div>
-
-                                                <div dir="ltr">
-                                                    <div class="mt-3" style="height: 330px">
-                                                        <canvas id="sales-analytics-chart"></canvas>
-                                                    </div>
-                                                </div>
-                                            </div>
-                                            <!-- end .px-4-->
-                                        </div>
-                                        <!-- end col-->
-                                    </div>
-                                    <!-- end row-->
-                                </div>
-                                <!-- end card-body-->
-                            </div>
-                            <!-- end card-->
-                        </div>
-                        <!-- end col-->
-                    </div>
-                    <!-- end row-->
-
-                        <!-- end col-->
-                    </div>
-                    <!-- end row-->
+    <div class="content-page">
+        <div class="container-fluid">
+            <div class="page-title-head d-flex align-items-center">
+                <div class="flex-grow-1">
+                    <h4 class="page-main-title m-0">Dashboard</h4>
                 </div>
-                <!-- container -->
 
-                <!-- Footer Start -->
-                <footer class="footer">
-                    <div class="container-fluid">
-                        <div class="row">
-                            <div class="col-12 text-center">
-                                
-                                <span data-current-year></span>
-                               Easy services <span class="fw-semibold"></span>
-                            </div>
-                        </div>
-                    </div>
-                </footer>
-                <!-- end Footer -->
-
+                <div class="text-end">
+                    <ol class="breadcrumb m-0 py-0">
+                        <li class="breadcrumb-item"><a href="javascript: void(0);">Dashboards</a></li>
+                        <li class="breadcrumb-item active">eCommerce</li>
+                    </ol>
+                </div>
             </div>
 
-            <!-- ============================================================== -->
-            <!-- End of Main Content -->
-            <!-- ============================================================== -->
+
+            <div class="row row-cols-xxl-4 row-cols-md-2 row-cols-1">
+                <!-- Total Sales Widget -->
+                <div class="col">
+                    <div class="card">
+                        <div class="card-body">
+                            <div class="d-flex justify-content-between align-items-center">
+                                <div class="avatar fs-60 avatar-img-size flex-shrink-0">
+                                    <span class="avatar-title bg-primary-subtle text-primary rounded-circle fs-24">
+                                        <i data-lucide="credit-card"></i>
+                                    </span>
+                                </div>
+                                <div class="text-end">
+                                    <h3 class="mb-2 fw-normal">$<span data-target="124.7">0</span>K</h3>
+                                    <p class="mb-0 text-muted"><span>Total Sales</span></p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- end col -->
+
+                <!-- Orders Placed Widget -->
+                <div class="col">
+                    <div class="card">
+                        <div class="card-body">
+                            <div class="d-flex justify-content-between align-items-center">
+                                <div class="avatar fs-60 avatar-img-size flex-shrink-0">
+                                    <span class="avatar-title bg-success-subtle text-success rounded-circle fs-24">
+                                        <i data-lucide="shopping-cart"></i>
+                                    </span>
+                                </div>
+                                <div class="text-end">
+                                    <h3 class="mb-2 fw-normal"><span data-target="2358">0</span></h3>
+                                    <p class="mb-0 text-muted"><span>Orders Placed</span></p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- end col -->
+
+                <!-- Active Customers Widget -->
+                <div class="col">
+                    <div class="card">
+                        <div class="card-body">
+                            <div class="d-flex justify-content-between align-items-center">
+                                <div class="avatar fs-60 avatar-img-size flex-shrink-0">
+                                    <span class="avatar-title bg-info-subtle text-info rounded-circle fs-24">
+                                        <i data-lucide="users"></i>
+                                    </span>
+                                </div>
+                                <div class="text-end">
+                                    <h3 class="mb-2 fw-normal"><span data-target="839">0</span></h3>
+                                    <p class="mb-0 text-muted"><span>Active Customers</span></p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- end col -->
+
+                <!-- Refund Requests Widget -->
+                <div class="col">
+                    <div class="card">
+                        <div class="card-body">
+                            <div class="d-flex justify-content-between align-items-center">
+                                <div class="avatar fs-60 avatar-img-size flex-shrink-0">
+                                    <span class="avatar-title bg-warning-subtle text-warning rounded-circle fs-24">
+                                        <i data-lucide="banknote-arrow-down"></i>
+                                    </span>
+                                </div>
+                                <div class="text-end">
+                                    <h3 class="mb-2 fw-normal"><span data-target="41">0</span></h3>
+                                    <p class="mb-0 text-muted"><span>Refund Requests</span></p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- end col -->
+            </div>
+            <!-- end row -->
+
+            <div class="row">
+                <div class="col-12">
+                    <div class="card">
+                        <div class="card-body p-0">
+                            <div class="row g-0">
+                                <div class="col-xxl-3 col-xl-6 order-xl-1 order-xxl-0">
+                                    <div class="p-3 border-end border-dashed">
+                                        <h4 class="card-title mb-0">Total Sales</h4>
+                                        <p class="text-muted fs-xs">You have 21 pending orders awaiting fulfillment.</p>
+
+                                        <div class="row mt-4">
+                                            <div class="col-lg-12">
+                                                <div style="height: 300px">
+                                                    <canvas id="multi-pie-chart"></canvas>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <!-- end .p-4-->
+                                    <hr class="d-xxl-none border-light m-0" />
+                                </div>
+                                <!-- end col-->
+                                <div class="col-xxl-9 order-xl-3 order-xxl-1">
+                                    <div class="px-4 py-3">
+                                        <div class="d-flex justify-content-between mb-3">
+                                            <h4 class="card-title">Sales Analytics</h4>
+                                            <a href="#!"
+                                                class="link-reset text-decoration-underline fw-semibold link-offset-3">View
+                                                Reports <i data-lucide="arrow-right"></i></a>
+                                        </div>
+
+                                        <div dir="ltr">
+                                            <div class="mt-3" style="height: 330px">
+                                                <canvas id="sales-analytics-chart"></canvas>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <!-- end .px-4-->
+                                </div>
+                                <!-- end col-->
+                            </div>
+                            <!-- end row-->
+                        </div>
+                        <!-- end card-body-->
+                    </div>
+                    <!-- end card-->
+                </div>
+                <!-- end col-->
+            </div>
+            <!-- end row-->
+
+            <!-- end col-->
         </div>
-        <!-- END wrapper -->
+        <!-- end row-->
+    </div>
+    <!-- container -->
 
-        <div class="offcanvas offcanvas-end overflow-hidden" tabindex="-1" id="theme-settings-offcanvas">
-            <div class="d-flex justify-content-between text-bg-primary gap-2 p-3" style="background-image: url(assets/images/settings-bg.png)">
-                <div>
-                    <h5 class="mb-1 fw-bold text-white text-uppercase">Admin Customizer</h5>
-                    <p class="text-white text-opacity-75 fst-italic fw-medium mb-0">Easily configure layout, styles, and preferences for your admin interface.</p>
-                </div>
+    <!-- Footer Start -->
+    <footer class="footer">
+        <div class="container-fluid">
+            <div class="row">
+                <div class="col-12 text-center">
 
-                <div class="flex-grow-0">
-                    <button type="button" class="d-block btn btn-sm bg-white bg-opacity-25 text-white rounded-circle btn-icon" data-bs-dismiss="offcanvas">
-                        <i data-lucide="x" class="fs-lg"></i>
-                    </button>
-                </div>
-            </div>
-
-            <div class="offcanvas-body theme-customizer-bar p-0 h-100" data-simplebar="">
-                <div id="skin" class="p-3 border-bottom border-dashed">
-                    <h5 class="mb-3 fw-bold">Select Theme</h5>
-                    <div class="row g-3">
-                        <div class="col-6" id="skin-default">
-                            <div class="form-check card-radio">
-                                <input class="form-check-input" type="radio" name="data-skin" id="demo-skin-default" value="default" />
-                                <label class="form-check-label p-0 w-100" for="demo-skin-default">
-                                    <img src="assets/images/layouts/skin-default.png" alt="layout-img" class="img-fluid" />
-                                </label>
-                            </div>
-                            <h5 class="text-center text-muted mt-2 mb-0">Default</h5>
-                        </div>
-
-                        <div class="col-6" id="skin-minimal">
-                            <div class="form-check card-radio">
-                                <input class="form-check-input" type="radio" name="data-skin" id="demo-skin-minimal" value="minimal" />
-                                <label class="form-check-label p-0 w-100" for="demo-skin-minimal">
-                                    <img src="assets/images/layouts/skin-minimal.png" alt="layout-img" class="img-fluid" />
-                                </label>
-                            </div>
-                            <h5 class="text-center text-muted mt-2 mb-0">Minimal</h5>
-                        </div>
-
-                        <div class="col-6" id="skin-modern">
-                            <div class="form-check card-radio">
-                                <input class="form-check-input" type="radio" name="data-skin" id="demo-skin-modern" value="modern" />
-                                <label class="form-check-label p-0 w-100" for="demo-skin-modern">
-                                    <img src="assets/images/layouts/skin-modern.png" alt="layout-img" class="img-fluid" />
-                                </label>
-                            </div>
-                            <h5 class="text-center text-muted mt-2 mb-0">Modern</h5>
-                        </div>
-
-                        <div class="col-6" id="skin-material">
-                            <div class="form-check card-radio">
-                                <input class="form-check-input" type="radio" name="data-skin" id="demo-skin-material" value="material" />
-                                <label class="form-check-label p-0 w-100" for="demo-skin-material">
-                                    <img src="assets/images/layouts/skin-material.png" alt="layout-img" class="img-fluid" />
-                                </label>
-                            </div>
-                            <h5 class="text-center text-muted mt-2 mb-0">Material</h5>
-                        </div>
-
-                        <div class="col-6" id="skin-saas">
-                            <div class="form-check card-radio">
-                                <input class="form-check-input" type="radio" name="data-skin" id="demo-skin-saas" value="saas" />
-                                <label class="form-check-label p-0 w-100" for="demo-skin-saas">
-                                    <img src="assets/images/layouts/skin-saas.png" alt="layout-img" class="img-fluid" />
-                                </label>
-                            </div>
-                            <h5 class="text-center text-muted mt-2 mb-0">SaaS</h5>
-                        </div>
-
-                        <div class="col-6" id="skin-flat">
-                            <div class="form-check card-radio">
-                                <input class="form-check-input" type="radio" name="data-skin" id="demo-skin-flat" value="flat" />
-                                <label class="form-check-label p-0 w-100" for="demo-skin-flat">
-                                    <img src="assets/images/layouts/skin-flat.png" alt="layout-img" class="img-fluid" />
-                                </label>
-                            </div>
-                            <h5 class="text-center text-muted mt-2 mb-0">Flat</h5>
-                        </div>
-
-                        <div class="col-6" id="skin-galaxy">
-                            <div class="form-check card-radio">
-                                <input class="form-check-input" type="radio" name="data-skin" id="demo-skin-galaxy" value="galaxy" />
-                                <label class="form-check-label p-0 w-100" for="demo-skin-galaxy">
-                                    <img src="assets/images/layouts/skin-galaxy.png" alt="layout-img" class="img-fluid" />
-                                </label>
-                            </div>
-                            <h5 class="text-center text-muted mt-2 mb-0">Galaxy</h5>
-                        </div>
-
-                        <div class="col-6" id="skin-retro">
-                            <div class="form-check card-radio">
-                                <input class="form-check-input" type="radio" name="data-skin" id="demo-skin-retro" value="retro" />
-                                <label class="form-check-label p-0 w-100" for="demo-skin-retro">
-                                    <img src="assets/images/layouts/skin-retro.png" alt="layout-img" class="img-fluid" />
-                                </label>
-                            </div>
-                            <h5 class="text-center text-muted mt-2 mb-0">Retro</h5>
-                        </div>
-
-                        <div class="col-6" id="skin-neon">
-                            <div class="form-check card-radio">
-                                <input class="form-check-input" type="radio" name="data-skin" id="demo-skin-neon" value="neon" />
-                                <label class="form-check-label p-0 w-100" for="demo-skin-neon">
-                                    <img src="assets/images/layouts/skin-neon.png" alt="layout-img" class="img-fluid" />
-                                </label>
-                            </div>
-                            <h5 class="text-center text-muted mt-2 mb-0">Neon</h5>
-                        </div>
-
-                        <div class="col-6" id="skin-pixel">
-                            <div class="form-check card-radio">
-                                <input class="form-check-input" type="radio" name="data-skin" id="demo-skin-pixel" value="pixel" />
-                                <label class="form-check-label p-0 w-100" for="demo-skin-pixel">
-                                    <img src="assets/images/layouts/skin-pixel.png" alt="layout-img" class="img-fluid" />
-                                </label>
-                            </div>
-                            <h5 class="text-center text-muted mt-2 mb-0">Pixel</h5>
-                        </div>
-                    </div>
-                </div>
-
-                <div id="theme" class="p-3 border-bottom border-dashed">
-                    <h5 class="mb-3 fw-bold">Color Scheme</h5>
-                    <div class="row">
-                        <div class="col-4" id="theme-light">
-                            <div class="form-check card-radio">
-                                <input class="form-check-input" type="radio" name="data-bs-theme" id="layout-color-light" value="light" />
-                                <label class="form-check-label p-0 w-100" for="layout-color-light">
-                                    <img src="assets/images/layouts/theme-light.png" alt="layout-img" class="img-fluid" />
-                                </label>
-                            </div>
-                            <h5 class="text-center text-muted mt-2 mb-0">Light</h5>
-                        </div>
-
-                        <div class="col-4" id="theme-dark">
-                            <div class="form-check card-radio">
-                                <input class="form-check-input" type="radio" name="data-bs-theme" id="layout-color-dark" value="dark" />
-                                <label class="form-check-label p-0 w-100" for="layout-color-dark">
-                                    <img src="assets/images/layouts/theme-dark.png" alt="layout-img" class="img-fluid" />
-                                </label>
-                            </div>
-                            <h5 class="text-center text-muted mt-2 mb-0">Dark</h5>
-                        </div>
-
-                        <div class="col-4" id="theme-system">
-                            <div class="form-check card-radio">
-                                <input class="form-check-input" type="radio" name="data-bs-theme" id="layout-color-system" value="system" />
-                                <label class="form-check-label p-0 w-100" for="layout-color-system">
-                                    <img src="assets/images/layouts/theme-system.png" alt="layout-img" class="img-fluid" />
-                                </label>
-                            </div>
-                            <h5 class="text-center text-muted mt-2 mb-0">System</h5>
-                        </div>
-                    </div>
-                </div>
-
-                <div id="topbar-color" class="p-3 border-bottom border-dashed">
-                    <h5 class="mb-3 fw-bold">Topbar Color</h5>
-
-                    <div class="row g-3">
-                        <div class="col-4" id="topbar-color-light">
-                            <div class="form-check card-radio">
-                                <input class="form-check-input" type="radio" name="data-topbar-color" id="layout-topbar-color-light" value="light" />
-                                <label class="form-check-label p-0 w-100" for="layout-topbar-color-light">
-                                    <img src="assets/images/layouts/topbar-color-light.png" alt="layout-img" class="img-fluid" />
-                                </label>
-                            </div>
-                            <h5 class="text-center text-muted mt-2 mb-0">Light</h5>
-                        </div>
-
-                        <div class="col-4" id="topbar-color-dark">
-                            <div class="form-check card-radio">
-                                <input class="form-check-input" type="radio" name="data-topbar-color" id="layout-topbar-color-dark" value="dark" />
-                                <label class="form-check-label p-0 w-100" for="layout-topbar-color-dark">
-                                    <img src="assets/images/layouts/topbar-color-dark.png" alt="layout-img" class="img-fluid" />
-                                </label>
-                            </div>
-                            <h5 class="fs-sm text-center text-muted mt-2 mb-0">Dark</h5>
-                        </div>
-
-                        <div class="col-4" id="topbar-color-gray">
-                            <div class="form-check card-radio">
-                                <input class="form-check-input" type="radio" name="data-topbar-color" id="layout-topbar-color-gray" value="gray" />
-                                <label class="form-check-label p-0 w-100" for="layout-topbar-color-gray">
-                                    <img src="assets/images/layouts/topbar-color-gray.png" alt="layout-img" class="img-fluid" />
-                                </label>
-                            </div>
-                            <h5 class="fs-sm text-center text-muted mt-2 mb-0">Gray</h5>
-                        </div>
-
-                        <div class="col-4" id="topbar-color-gradient">
-                            <div class="form-check card-radio">
-                                <input class="form-check-input" type="radio" name="data-topbar-color" id="layout-topbar-color-gradient" value="gradient" />
-                                <label class="form-check-label p-0 w-100" for="layout-topbar-color-gradient">
-                                    <img src="assets/images/layouts/topbar-color-gradient.png" alt="layout-img" class="img-fluid" />
-                                </label>
-                            </div>
-                            <h5 class="fs-sm text-center text-muted mt-2 mb-0">Gradient</h5>
-                        </div>
-                    </div>
-                </div>
-
-                <div id="sidenav-color" class="p-3 border-bottom border-dashed">
-                    <h5 class="mb-3 fw-bold">Sidenav Color</h5>
-
-                    <div class="row g-3">
-                        <div class="col-4" id="sidenav-color-light">
-                            <div class="form-check sidebar-setting card-radio">
-                                <input class="form-check-input" type="radio" name="data-menu-color" id="layout-sidenav-color-light" value="light" />
-                                <label class="form-check-label p-0 w-100" for="layout-sidenav-color-light">
-                                    <img src="assets/images/layouts/sidenav-color-light.png" alt="layout-img" class="img-fluid" />
-                                </label>
-                            </div>
-                            <h5 class="fs-sm text-center text-muted mt-2 mb-0">Light</h5>
-                        </div>
-
-                        <div class="col-4" id="sidenav-color-dark">
-                            <div class="form-check sidebar-setting card-radio">
-                                <input class="form-check-input" type="radio" name="data-menu-color" id="layout-sidenav-color-dark" value="dark" />
-                                <label class="form-check-label p-0 w-100" for="layout-sidenav-color-dark">
-                                    <img src="assets/images/layouts/sidenav-color-dark.png" alt="layout-img" class="img-fluid" />
-                                </label>
-                            </div>
-                            <h5 class="fs-sm text-center text-muted mt-2 mb-0">Dark</h5>
-                        </div>
-
-                        <div class="col-4" id="sidenav-color-gray">
-                            <div class="form-check sidebar-setting card-radio">
-                                <input class="form-check-input" type="radio" name="data-menu-color" id="layout-sidenav-color-gray" value="gray" />
-                                <label class="form-check-label p-0 w-100" for="layout-sidenav-color-gray">
-                                    <img src="assets/images/layouts/sidenav-color-gray.png" alt="layout-img" class="img-fluid" />
-                                </label>
-                            </div>
-                            <h5 class="fs-sm text-center text-muted mt-2 mb-0">Gray</h5>
-                        </div>
-
-                        <div class="col-4" id="sidenav-color-gradient">
-                            <div class="form-check sidebar-setting card-radio">
-                                <input class="form-check-input" type="radio" name="data-menu-color" id="layout-sidenav-color-gradient" value="gradient" />
-                                <label class="form-check-label p-0 w-100" for="layout-sidenav-color-gradient">
-                                    <img src="assets/images/layouts/sidenav-color-gradient.png" alt="layout-img" class="img-fluid" />
-                                </label>
-                            </div>
-                            <h5 class="fs-sm text-center text-muted mt-2 mb-0">Gradient</h5>
-                        </div>
-                        <div class="col-4" id="sidenav-color-image">
-                            <div class="form-check sidebar-setting card-radio">
-                                <input class="form-check-input" type="radio" name="data-menu-color" id="layout-sidenav-color-image" value="image" />
-                                <label class="form-check-label p-0 w-100" for="layout-sidenav-color-image">
-                                    <img src="assets/images/layouts/sidenav-color-image.png" alt="layout-img" class="img-fluid" />
-                                </label>
-                            </div>
-                            <h5 class="fs-sm text-center text-muted mt-2 mb-0">Image</h5>
-                        </div>
-                    </div>
-                </div>
-
-                <div id="sidenav-size" class="p-3 border-bottom border-dashed">
-                    <h5 class="mb-3 fw-bold">Sidebar Size</h5>
-
-                    <div class="row g-3">
-                        <div class="col-4" id="sidenav-size-default">
-                            <div class="form-check sidebar-setting card-radio">
-                                <input class="form-check-input" type="radio" name="data-sidenav-size" id="layout-sidenav-size-default" value="default" />
-                                <label class="form-check-label p-0 w-100" for="layout-sidenav-size-default">
-                                    <img src="assets/images/layouts/sidenav-size-default.png" alt="layout-img" class="img-fluid" />
-                                </label>
-                            </div>
-                            <h5 class="mb-0 text-center text-muted mt-2">Default</h5>
-                        </div>
-
-                        <div class="col-4" id="sidenav-size-compact">
-                            <div class="form-check sidebar-setting card-radio">
-                                <input class="form-check-input" type="radio" name="data-sidenav-size" id="layout-sidenav-size-compact" value="compact" />
-                                <label class="form-check-label p-0 w-100" for="layout-sidenav-size-compact">
-                                    <img src="assets/images/layouts/sidenav-size-compact.png" alt="layout-img" class="img-fluid" />
-                                </label>
-                            </div>
-                            <h5 class="mb-0 text-center text-muted mt-2">Compact</h5>
-                        </div>
-
-                        <div class="col-4" id="sidenav-size-condensed">
-                            <div class="form-check sidebar-setting card-radio">
-                                <input class="form-check-input" type="radio" name="data-sidenav-size" id="layout-sidenav-size-condensed" value="condensed" />
-                                <label class="form-check-label p-0 w-100" for="layout-sidenav-size-condensed">
-                                    <img src="assets/images/layouts/sidenav-size-condensed.png" alt="layout-img" class="img-fluid" />
-                                </label>
-                            </div>
-                            <h5 class="mb-0 text-center text-muted mt-2">Condensed</h5>
-                        </div>
-
-                        <div class="col-4" id="sidenav-size-on-hover">
-                            <div class="form-check sidebar-setting card-radio">
-                                <input class="form-check-input" type="radio" name="data-sidenav-size" id="layout-sidenav-size-small-hover" value="on-hover" />
-                                <label class="form-check-label p-0 w-100" for="layout-sidenav-size-small-hover">
-                                    <img src="assets/images/layouts/sidenav-size-on-hover.png" alt="layout-img" class="img-fluid" />
-                                </label>
-                            </div>
-                            <h5 class="mb-0 text-center text-muted mt-2">On Hover</h5>
-                        </div>
-
-                        <div class="col-4" id="sidenav-size-on-hover-active">
-                            <div class="form-check sidebar-setting card-radio">
-                                <input class="form-check-input" type="radio" name="data-sidenav-size" id="layout-sidenav-size-small-hover-active" value="on-hover-active" />
-                                <label class="form-check-label p-0 w-100" for="layout-sidenav-size-small-hover-active">
-                                    <img src="assets/images/layouts/sidenav-size-on-hover-active.png" alt="layout-img" class="img-fluid" />
-                                </label>
-                            </div>
-                            <h5 class="mb-0 fs-base text-center text-muted mt-2">On Hover - Show</h5>
-                        </div>
-
-                        <div class="col-4" id="sidenav-size-offcanvas">
-                            <div class="form-check sidebar-setting card-radio">
-                                <input class="form-check-input" type="radio" name="data-sidenav-size" id="layout-sidenav-size-offcanvas" value="offcanvas" />
-                                <label class="form-check-label p-0 w-100" for="layout-sidenav-size-offcanvas">
-                                    <img src="assets/images/layouts/sidenav-size-offcanvas.png" alt="layout-img" class="img-fluid" />
-                                </label>
-                            </div>
-                            <h5 class="mb-0 text-center text-muted mt-2">Offcanvas</h5>
-                        </div>
-                    </div>
-                </div>
-
-                <div id="width" class="p-3 border-bottom border-dashed">
-                    <h5 class="mb-3 fw-bold">Layout Width</h5>
-
-                    <div class="row g-3">
-                        <div class="col-4" id="width-fluid">
-                            <div class="form-check sidebar-setting card-radio">
-                                <input class="form-check-input" type="radio" name="data-layout-width" id="layout-width-fluid" value="fluid" />
-                                <label class="form-check-label p-0 w-100" for="layout-width-fluid">
-                                    <img src="assets/images/layouts/width-fluid.png" alt="layout-img" class="img-fluid" />
-                                </label>
-                            </div>
-                            <h5 class="mb-0 text-center text-muted mt-2">Fluid</h5>
-                        </div>
-
-                        <div class="col-4" id="width-boxed">
-                            <div class="form-check sidebar-setting card-radio">
-                                <input class="form-check-input" type="radio" name="data-layout-width" id="layout-width-boxed" value="boxed" />
-                                <label class="form-check-label p-0 w-100" for="layout-width-boxed">
-                                    <img src="assets/images/layouts/width-boxed.png" alt="layout-img" class="img-fluid" />
-                                </label>
-                            </div>
-                            <h5 class="mb-0 text-center text-muted mt-2">Boxed</h5>
-                        </div>
-                    </div>
-                </div>
-
-                <div id="dir" class="p-3 border-bottom border-dashed">
-                    <h5 class="mb-3 fw-bold">Layout Direction</h5>
-
-                    <div class="row g-3">
-                        <div class="col-4" id="dir-ltr">
-                            <div class="form-check sidebar-setting card-radio">
-                                <input class="form-check-input" type="radio" name="dir" id="layout-dir-ltr" value="ltr" />
-                                <label class="form-check-label p-0 w-100" for="layout-dir-ltr">
-                                    <img src="assets/images/layouts/dir-ltr.png" alt="layout-img" class="img-fluid" />
-                                </label>
-                            </div>
-                            <h5 class="mb-0 text-center text-muted mt-2">LTR</h5>
-                        </div>
-
-                        <div class="col-4" id="dir-rtl">
-                            <div class="form-check sidebar-setting card-radio">
-                                <input class="form-check-input" type="radio" name="dir" id="layout-dir-rtl" value="rtl" />
-                                <label class="form-check-label p-0 w-100" for="layout-dir-rtl">
-                                    <img src="assets/images/layouts/dir-rtl.png" alt="layout-img" class="img-fluid" />
-                                </label>
-                            </div>
-                            <h5 class="mb-0 text-center text-muted mt-2">RTL</h5>
-                        </div>
-                    </div>
-                </div>
-
-                <div id="position" class="p-3 border-bottom border-dashed">
-                    <div class="d-flex justify-content-between align-items-center">
-                        <h5 class="fw-bold mb-0">Layout Position</h5>
-
-                        <div class="d-flex gap-1">
-                            <div id="position-fixed">
-                                <input type="radio" class="btn-check" name="data-layout-position" id="layout-position-fixed" value="fixed" />
-                                <label class="btn btn-sm btn-soft-warning w-sm" for="layout-position-fixed">Fixed</label>
-                            </div>
-                            <div id="position-scrollable">
-                                <input type="radio" class="btn-check" name="data-layout-position" id="layout-position-scrollable" value="scrollable" />
-                                <label class="btn btn-sm btn-soft-warning w-sm ms-0" for="layout-position-scrollable">Scrollable</label>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <div id="sidenav-user" class="p-3">
-                    <div class="d-flex justify-content-between align-items-center">
-                        <h5 class="mb-0">
-                            <label class="fw-bold m-0" for="sidebaruser-check">Sidebar User Info</label>
-                        </h5>
-                        <div class="form-check form-switch fs-lg">
-                            <input type="checkbox" class="form-check-input" name="sidebar-user" id="sidebaruser-check" />
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-            <div class="offcanvas-footer border-top p-3 text-center">
-                <div class="row justify-content-end">
-                    <div class="col-6">
-                        <a href="https://1.envato.market/uboldadmin" class="btn btn-success fw-semibold py-2 w-100" target="_blank"><i data-lucide="shopping-basket" class="me-2 fs-md"></i> Buy Now</a>
-                    </div>
-                    <div class="col-6">
-                        <button type="button" class="btn btn-danger fw-semibold py-2 w-100" id="reset-layout"><i data-lucide="refresh-ccw" class="me-2 fs-md"></i> Reset</button>
-                    </div>
+                    <span data-current-year></span>
+                    Easy services <span class="fw-semibold"></span>
                 </div>
             </div>
         </div>
-        <!-- end offcanvas-->
- <!-- Vendor js -->
-<script src="assets/js/vendors.min.js"></script>
+    </footer>
+    <!-- end Footer -->
 
-<!-- App js -->
-<script src="assets/js/app.js"></script>
+    </div>
+
+    <!-- ============================================================== -->
+    <!-- End of Main Content -->
+    <!-- ============================================================== -->
+    </div>
+    <!-- END wrapper -->
+
+    <div class="offcanvas offcanvas-end overflow-hidden" tabindex="-1" id="theme-settings-offcanvas">
+        <div class="d-flex justify-content-between text-bg-primary gap-2 p-3"
+            style="background-image: url(assets/images/settings-bg.png)">
+            <div>
+                <h5 class="mb-1 fw-bold text-white text-uppercase">Admin Customizer</h5>
+                <p class="text-white text-opacity-75 fst-italic fw-medium mb-0">Easily configure layout, styles, and
+                    preferences for your admin interface.</p>
+            </div>
+
+            <div class="flex-grow-0">
+                <button type="button"
+                    class="d-block btn btn-sm bg-white bg-opacity-25 text-white rounded-circle btn-icon"
+                    data-bs-dismiss="offcanvas">
+                    <i data-lucide="x" class="fs-lg"></i>
+                </button>
+            </div>
+        </div>
+
+        <div class="offcanvas-body theme-customizer-bar p-0 h-100" data-simplebar="">
+            <div id="skin" class="p-3 border-bottom border-dashed">
+                <h5 class="mb-3 fw-bold">Select Theme</h5>
+                <div class="row g-3">
+                    <div class="col-6" id="skin-default">
+                        <div class="form-check card-radio">
+                            <input class="form-check-input" type="radio" name="data-skin" id="demo-skin-default"
+                                value="default" />
+                            <label class="form-check-label p-0 w-100" for="demo-skin-default">
+                                <img src="assets/images/layouts/skin-default.png" alt="layout-img" class="img-fluid" />
+                            </label>
+                        </div>
+                        <h5 class="text-center text-muted mt-2 mb-0">Default</h5>
+                    </div>
+
+                    <div class="col-6" id="skin-minimal">
+                        <div class="form-check card-radio">
+                            <input class="form-check-input" type="radio" name="data-skin" id="demo-skin-minimal"
+                                value="minimal" />
+                            <label class="form-check-label p-0 w-100" for="demo-skin-minimal">
+                                <img src="assets/images/layouts/skin-minimal.png" alt="layout-img" class="img-fluid" />
+                            </label>
+                        </div>
+                        <h5 class="text-center text-muted mt-2 mb-0">Minimal</h5>
+                    </div>
+
+                    <div class="col-6" id="skin-modern">
+                        <div class="form-check card-radio">
+                            <input class="form-check-input" type="radio" name="data-skin" id="demo-skin-modern"
+                                value="modern" />
+                            <label class="form-check-label p-0 w-100" for="demo-skin-modern">
+                                <img src="assets/images/layouts/skin-modern.png" alt="layout-img" class="img-fluid" />
+                            </label>
+                        </div>
+                        <h5 class="text-center text-muted mt-2 mb-0">Modern</h5>
+                    </div>
+
+                    <div class="col-6" id="skin-material">
+                        <div class="form-check card-radio">
+                            <input class="form-check-input" type="radio" name="data-skin" id="demo-skin-material"
+                                value="material" />
+                            <label class="form-check-label p-0 w-100" for="demo-skin-material">
+                                <img src="assets/images/layouts/skin-material.png" alt="layout-img" class="img-fluid" />
+                            </label>
+                        </div>
+                        <h5 class="text-center text-muted mt-2 mb-0">Material</h5>
+                    </div>
+
+                    <div class="col-6" id="skin-saas">
+                        <div class="form-check card-radio">
+                            <input class="form-check-input" type="radio" name="data-skin" id="demo-skin-saas"
+                                value="saas" />
+                            <label class="form-check-label p-0 w-100" for="demo-skin-saas">
+                                <img src="assets/images/layouts/skin-saas.png" alt="layout-img" class="img-fluid" />
+                            </label>
+                        </div>
+                        <h5 class="text-center text-muted mt-2 mb-0">SaaS</h5>
+                    </div>
+
+                    <div class="col-6" id="skin-flat">
+                        <div class="form-check card-radio">
+                            <input class="form-check-input" type="radio" name="data-skin" id="demo-skin-flat"
+                                value="flat" />
+                            <label class="form-check-label p-0 w-100" for="demo-skin-flat">
+                                <img src="assets/images/layouts/skin-flat.png" alt="layout-img" class="img-fluid" />
+                            </label>
+                        </div>
+                        <h5 class="text-center text-muted mt-2 mb-0">Flat</h5>
+                    </div>
+
+                    <div class="col-6" id="skin-galaxy">
+                        <div class="form-check card-radio">
+                            <input class="form-check-input" type="radio" name="data-skin" id="demo-skin-galaxy"
+                                value="galaxy" />
+                            <label class="form-check-label p-0 w-100" for="demo-skin-galaxy">
+                                <img src="assets/images/layouts/skin-galaxy.png" alt="layout-img" class="img-fluid" />
+                            </label>
+                        </div>
+                        <h5 class="text-center text-muted mt-2 mb-0">Galaxy</h5>
+                    </div>
+
+                    <div class="col-6" id="skin-retro">
+                        <div class="form-check card-radio">
+                            <input class="form-check-input" type="radio" name="data-skin" id="demo-skin-retro"
+                                value="retro" />
+                            <label class="form-check-label p-0 w-100" for="demo-skin-retro">
+                                <img src="assets/images/layouts/skin-retro.png" alt="layout-img" class="img-fluid" />
+                            </label>
+                        </div>
+                        <h5 class="text-center text-muted mt-2 mb-0">Retro</h5>
+                    </div>
+
+                    <div class="col-6" id="skin-neon">
+                        <div class="form-check card-radio">
+                            <input class="form-check-input" type="radio" name="data-skin" id="demo-skin-neon"
+                                value="neon" />
+                            <label class="form-check-label p-0 w-100" for="demo-skin-neon">
+                                <img src="assets/images/layouts/skin-neon.png" alt="layout-img" class="img-fluid" />
+                            </label>
+                        </div>
+                        <h5 class="text-center text-muted mt-2 mb-0">Neon</h5>
+                    </div>
+
+                    <div class="col-6" id="skin-pixel">
+                        <div class="form-check card-radio">
+                            <input class="form-check-input" type="radio" name="data-skin" id="demo-skin-pixel"
+                                value="pixel" />
+                            <label class="form-check-label p-0 w-100" for="demo-skin-pixel">
+                                <img src="assets/images/layouts/skin-pixel.png" alt="layout-img" class="img-fluid" />
+                            </label>
+                        </div>
+                        <h5 class="text-center text-muted mt-2 mb-0">Pixel</h5>
+                    </div>
+                </div>
+            </div>
+
+            <div id="theme" class="p-3 border-bottom border-dashed">
+                <h5 class="mb-3 fw-bold">Color Scheme</h5>
+                <div class="row">
+                    <div class="col-4" id="theme-light">
+                        <div class="form-check card-radio">
+                            <input class="form-check-input" type="radio" name="data-bs-theme" id="layout-color-light"
+                                value="light" />
+                            <label class="form-check-label p-0 w-100" for="layout-color-light">
+                                <img src="assets/images/layouts/theme-light.png" alt="layout-img" class="img-fluid" />
+                            </label>
+                        </div>
+                        <h5 class="text-center text-muted mt-2 mb-0">Light</h5>
+                    </div>
+
+                    <div class="col-4" id="theme-dark">
+                        <div class="form-check card-radio">
+                            <input class="form-check-input" type="radio" name="data-bs-theme" id="layout-color-dark"
+                                value="dark" />
+                            <label class="form-check-label p-0 w-100" for="layout-color-dark">
+                                <img src="assets/images/layouts/theme-dark.png" alt="layout-img" class="img-fluid" />
+                            </label>
+                        </div>
+                        <h5 class="text-center text-muted mt-2 mb-0">Dark</h5>
+                    </div>
+
+                    <div class="col-4" id="theme-system">
+                        <div class="form-check card-radio">
+                            <input class="form-check-input" type="radio" name="data-bs-theme" id="layout-color-system"
+                                value="system" />
+                            <label class="form-check-label p-0 w-100" for="layout-color-system">
+                                <img src="assets/images/layouts/theme-system.png" alt="layout-img" class="img-fluid" />
+                            </label>
+                        </div>
+                        <h5 class="text-center text-muted mt-2 mb-0">System</h5>
+                    </div>
+                </div>
+            </div>
+
+            <div id="topbar-color" class="p-3 border-bottom border-dashed">
+                <h5 class="mb-3 fw-bold">Topbar Color</h5>
+
+                <div class="row g-3">
+                    <div class="col-4" id="topbar-color-light">
+                        <div class="form-check card-radio">
+                            <input class="form-check-input" type="radio" name="data-topbar-color"
+                                id="layout-topbar-color-light" value="light" />
+                            <label class="form-check-label p-0 w-100" for="layout-topbar-color-light">
+                                <img src="assets/images/layouts/topbar-color-light.png" alt="layout-img"
+                                    class="img-fluid" />
+                            </label>
+                        </div>
+                        <h5 class="text-center text-muted mt-2 mb-0">Light</h5>
+                    </div>
+
+                    <div class="col-4" id="topbar-color-dark">
+                        <div class="form-check card-radio">
+                            <input class="form-check-input" type="radio" name="data-topbar-color"
+                                id="layout-topbar-color-dark" value="dark" />
+                            <label class="form-check-label p-0 w-100" for="layout-topbar-color-dark">
+                                <img src="assets/images/layouts/topbar-color-dark.png" alt="layout-img"
+                                    class="img-fluid" />
+                            </label>
+                        </div>
+                        <h5 class="fs-sm text-center text-muted mt-2 mb-0">Dark</h5>
+                    </div>
+
+                    <div class="col-4" id="topbar-color-gray">
+                        <div class="form-check card-radio">
+                            <input class="form-check-input" type="radio" name="data-topbar-color"
+                                id="layout-topbar-color-gray" value="gray" />
+                            <label class="form-check-label p-0 w-100" for="layout-topbar-color-gray">
+                                <img src="assets/images/layouts/topbar-color-gray.png" alt="layout-img"
+                                    class="img-fluid" />
+                            </label>
+                        </div>
+                        <h5 class="fs-sm text-center text-muted mt-2 mb-0">Gray</h5>
+                    </div>
+
+                    <div class="col-4" id="topbar-color-gradient">
+                        <div class="form-check card-radio">
+                            <input class="form-check-input" type="radio" name="data-topbar-color"
+                                id="layout-topbar-color-gradient" value="gradient" />
+                            <label class="form-check-label p-0 w-100" for="layout-topbar-color-gradient">
+                                <img src="assets/images/layouts/topbar-color-gradient.png" alt="layout-img"
+                                    class="img-fluid" />
+                            </label>
+                        </div>
+                        <h5 class="fs-sm text-center text-muted mt-2 mb-0">Gradient</h5>
+                    </div>
+                </div>
+            </div>
+
+            <div id="sidenav-color" class="p-3 border-bottom border-dashed">
+                <h5 class="mb-3 fw-bold">Sidenav Color</h5>
+
+                <div class="row g-3">
+                    <div class="col-4" id="sidenav-color-light">
+                        <div class="form-check sidebar-setting card-radio">
+                            <input class="form-check-input" type="radio" name="data-menu-color"
+                                id="layout-sidenav-color-light" value="light" />
+                            <label class="form-check-label p-0 w-100" for="layout-sidenav-color-light">
+                                <img src="assets/images/layouts/sidenav-color-light.png" alt="layout-img"
+                                    class="img-fluid" />
+                            </label>
+                        </div>
+                        <h5 class="fs-sm text-center text-muted mt-2 mb-0">Light</h5>
+                    </div>
+
+                    <div class="col-4" id="sidenav-color-dark">
+                        <div class="form-check sidebar-setting card-radio">
+                            <input class="form-check-input" type="radio" name="data-menu-color"
+                                id="layout-sidenav-color-dark" value="dark" />
+                            <label class="form-check-label p-0 w-100" for="layout-sidenav-color-dark">
+                                <img src="assets/images/layouts/sidenav-color-dark.png" alt="layout-img"
+                                    class="img-fluid" />
+                            </label>
+                        </div>
+                        <h5 class="fs-sm text-center text-muted mt-2 mb-0">Dark</h5>
+                    </div>
+
+                    <div class="col-4" id="sidenav-color-gray">
+                        <div class="form-check sidebar-setting card-radio">
+                            <input class="form-check-input" type="radio" name="data-menu-color"
+                                id="layout-sidenav-color-gray" value="gray" />
+                            <label class="form-check-label p-0 w-100" for="layout-sidenav-color-gray">
+                                <img src="assets/images/layouts/sidenav-color-gray.png" alt="layout-img"
+                                    class="img-fluid" />
+                            </label>
+                        </div>
+                        <h5 class="fs-sm text-center text-muted mt-2 mb-0">Gray</h5>
+                    </div>
+
+                    <div class="col-4" id="sidenav-color-gradient">
+                        <div class="form-check sidebar-setting card-radio">
+                            <input class="form-check-input" type="radio" name="data-menu-color"
+                                id="layout-sidenav-color-gradient" value="gradient" />
+                            <label class="form-check-label p-0 w-100" for="layout-sidenav-color-gradient">
+                                <img src="assets/images/layouts/sidenav-color-gradient.png" alt="layout-img"
+                                    class="img-fluid" />
+                            </label>
+                        </div>
+                        <h5 class="fs-sm text-center text-muted mt-2 mb-0">Gradient</h5>
+                    </div>
+                    <div class="col-4" id="sidenav-color-image">
+                        <div class="form-check sidebar-setting card-radio">
+                            <input class="form-check-input" type="radio" name="data-menu-color"
+                                id="layout-sidenav-color-image" value="image" />
+                            <label class="form-check-label p-0 w-100" for="layout-sidenav-color-image">
+                                <img src="assets/images/layouts/sidenav-color-image.png" alt="layout-img"
+                                    class="img-fluid" />
+                            </label>
+                        </div>
+                        <h5 class="fs-sm text-center text-muted mt-2 mb-0">Image</h5>
+                    </div>
+                </div>
+            </div>
+
+            <div id="sidenav-size" class="p-3 border-bottom border-dashed">
+                <h5 class="mb-3 fw-bold">Sidebar Size</h5>
+
+                <div class="row g-3">
+                    <div class="col-4" id="sidenav-size-default">
+                        <div class="form-check sidebar-setting card-radio">
+                            <input class="form-check-input" type="radio" name="data-sidenav-size"
+                                id="layout-sidenav-size-default" value="default" />
+                            <label class="form-check-label p-0 w-100" for="layout-sidenav-size-default">
+                                <img src="assets/images/layouts/sidenav-size-default.png" alt="layout-img"
+                                    class="img-fluid" />
+                            </label>
+                        </div>
+                        <h5 class="mb-0 text-center text-muted mt-2">Default</h5>
+                    </div>
+
+                    <div class="col-4" id="sidenav-size-compact">
+                        <div class="form-check sidebar-setting card-radio">
+                            <input class="form-check-input" type="radio" name="data-sidenav-size"
+                                id="layout-sidenav-size-compact" value="compact" />
+                            <label class="form-check-label p-0 w-100" for="layout-sidenav-size-compact">
+                                <img src="assets/images/layouts/sidenav-size-compact.png" alt="layout-img"
+                                    class="img-fluid" />
+                            </label>
+                        </div>
+                        <h5 class="mb-0 text-center text-muted mt-2">Compact</h5>
+                    </div>
+
+                    <div class="col-4" id="sidenav-size-condensed">
+                        <div class="form-check sidebar-setting card-radio">
+                            <input class="form-check-input" type="radio" name="data-sidenav-size"
+                                id="layout-sidenav-size-condensed" value="condensed" />
+                            <label class="form-check-label p-0 w-100" for="layout-sidenav-size-condensed">
+                                <img src="assets/images/layouts/sidenav-size-condensed.png" alt="layout-img"
+                                    class="img-fluid" />
+                            </label>
+                        </div>
+                        <h5 class="mb-0 text-center text-muted mt-2">Condensed</h5>
+                    </div>
+
+                    <div class="col-4" id="sidenav-size-on-hover">
+                        <div class="form-check sidebar-setting card-radio">
+                            <input class="form-check-input" type="radio" name="data-sidenav-size"
+                                id="layout-sidenav-size-small-hover" value="on-hover" />
+                            <label class="form-check-label p-0 w-100" for="layout-sidenav-size-small-hover">
+                                <img src="assets/images/layouts/sidenav-size-on-hover.png" alt="layout-img"
+                                    class="img-fluid" />
+                            </label>
+                        </div>
+                        <h5 class="mb-0 text-center text-muted mt-2">On Hover</h5>
+                    </div>
+
+                    <div class="col-4" id="sidenav-size-on-hover-active">
+                        <div class="form-check sidebar-setting card-radio">
+                            <input class="form-check-input" type="radio" name="data-sidenav-size"
+                                id="layout-sidenav-size-small-hover-active" value="on-hover-active" />
+                            <label class="form-check-label p-0 w-100" for="layout-sidenav-size-small-hover-active">
+                                <img src="assets/images/layouts/sidenav-size-on-hover-active.png" alt="layout-img"
+                                    class="img-fluid" />
+                            </label>
+                        </div>
+                        <h5 class="mb-0 fs-base text-center text-muted mt-2">On Hover - Show</h5>
+                    </div>
+
+                    <div class="col-4" id="sidenav-size-offcanvas">
+                        <div class="form-check sidebar-setting card-radio">
+                            <input class="form-check-input" type="radio" name="data-sidenav-size"
+                                id="layout-sidenav-size-offcanvas" value="offcanvas" />
+                            <label class="form-check-label p-0 w-100" for="layout-sidenav-size-offcanvas">
+                                <img src="assets/images/layouts/sidenav-size-offcanvas.png" alt="layout-img"
+                                    class="img-fluid" />
+                            </label>
+                        </div>
+                        <h5 class="mb-0 text-center text-muted mt-2">Offcanvas</h5>
+                    </div>
+                </div>
+            </div>
+
+            <div id="width" class="p-3 border-bottom border-dashed">
+                <h5 class="mb-3 fw-bold">Layout Width</h5>
+
+                <div class="row g-3">
+                    <div class="col-4" id="width-fluid">
+                        <div class="form-check sidebar-setting card-radio">
+                            <input class="form-check-input" type="radio" name="data-layout-width"
+                                id="layout-width-fluid" value="fluid" />
+                            <label class="form-check-label p-0 w-100" for="layout-width-fluid">
+                                <img src="assets/images/layouts/width-fluid.png" alt="layout-img" class="img-fluid" />
+                            </label>
+                        </div>
+                        <h5 class="mb-0 text-center text-muted mt-2">Fluid</h5>
+                    </div>
+
+                    <div class="col-4" id="width-boxed">
+                        <div class="form-check sidebar-setting card-radio">
+                            <input class="form-check-input" type="radio" name="data-layout-width"
+                                id="layout-width-boxed" value="boxed" />
+                            <label class="form-check-label p-0 w-100" for="layout-width-boxed">
+                                <img src="assets/images/layouts/width-boxed.png" alt="layout-img" class="img-fluid" />
+                            </label>
+                        </div>
+                        <h5 class="mb-0 text-center text-muted mt-2">Boxed</h5>
+                    </div>
+                </div>
+            </div>
+
+            <div id="dir" class="p-3 border-bottom border-dashed">
+                <h5 class="mb-3 fw-bold">Layout Direction</h5>
+
+                <div class="row g-3">
+                    <div class="col-4" id="dir-ltr">
+                        <div class="form-check sidebar-setting card-radio">
+                            <input class="form-check-input" type="radio" name="dir" id="layout-dir-ltr" value="ltr" />
+                            <label class="form-check-label p-0 w-100" for="layout-dir-ltr">
+                                <img src="assets/images/layouts/dir-ltr.png" alt="layout-img" class="img-fluid" />
+                            </label>
+                        </div>
+                        <h5 class="mb-0 text-center text-muted mt-2">LTR</h5>
+                    </div>
+
+                    <div class="col-4" id="dir-rtl">
+                        <div class="form-check sidebar-setting card-radio">
+                            <input class="form-check-input" type="radio" name="dir" id="layout-dir-rtl" value="rtl" />
+                            <label class="form-check-label p-0 w-100" for="layout-dir-rtl">
+                                <img src="assets/images/layouts/dir-rtl.png" alt="layout-img" class="img-fluid" />
+                            </label>
+                        </div>
+                        <h5 class="mb-0 text-center text-muted mt-2">RTL</h5>
+                    </div>
+                </div>
+            </div>
+
+            <div id="position" class="p-3 border-bottom border-dashed">
+                <div class="d-flex justify-content-between align-items-center">
+                    <h5 class="fw-bold mb-0">Layout Position</h5>
+
+                    <div class="d-flex gap-1">
+                        <div id="position-fixed">
+                            <input type="radio" class="btn-check" name="data-layout-position" id="layout-position-fixed"
+                                value="fixed" />
+                            <label class="btn btn-sm btn-soft-warning w-sm" for="layout-position-fixed">Fixed</label>
+                        </div>
+                        <div id="position-scrollable">
+                            <input type="radio" class="btn-check" name="data-layout-position"
+                                id="layout-position-scrollable" value="scrollable" />
+                            <label class="btn btn-sm btn-soft-warning w-sm ms-0"
+                                for="layout-position-scrollable">Scrollable</label>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div id="sidenav-user" class="p-3">
+                <div class="d-flex justify-content-between align-items-center">
+                    <h5 class="mb-0">
+                        <label class="fw-bold m-0" for="sidebaruser-check">Sidebar User Info</label>
+                    </h5>
+                    <div class="form-check form-switch fs-lg">
+                        <input type="checkbox" class="form-check-input" name="sidebar-user" id="sidebaruser-check" />
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="offcanvas-footer border-top p-3 text-center">
+            <div class="row justify-content-end">
+                <div class="col-6">
+                    <a href="https://1.envato.market/uboldadmin" class="btn btn-success fw-semibold py-2 w-100"
+                        target="_blank"><i data-lucide="shopping-basket" class="me-2 fs-md"></i> Buy Now</a>
+                </div>
+                <div class="col-6">
+                    <button type="button" class="btn btn-danger fw-semibold py-2 w-100" id="reset-layout"><i
+                            data-lucide="refresh-ccw" class="me-2 fs-md"></i> Reset</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- end offcanvas-->
+    <!-- Vendor js -->
+    <script src="assets/js/vendors.min.js"></script>
+
+    <!-- App js -->
+    <script src="assets/js/app.js"></script>
 
 
-        <!-- E Charts js -->
-        <script src="assets/plugins/chartjs/chart.umd.js"></script>
+    <!-- E Charts js -->
+    <script src="assets/plugins/chartjs/chart.umd.js"></script>
 
-        <!-- Custom table -->
-        <script src="assets/js/pages/custom-table.js"></script>
+    <!-- Custom table -->
+    <script src="assets/js/pages/custom-table.js"></script>
 
-        <!-- Dashboard Page js -->
-        <script src="assets/js/pages/dashboard-ecommerce.js"></script>
-    </body>
+    <!-- Dashboard Page js -->
+    <script src="assets/js/pages/dashboard-ecommerce.js"></script>
+</body>
+
 </html>
