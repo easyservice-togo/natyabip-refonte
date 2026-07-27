@@ -19298,7 +19298,7 @@ html[data-skin=pixel] .card .card-title {
     position: sticky;
     top: 0;
     z-index: 1001;
-    background: #193985;
+    background: #000930;
     -webkit-box-shadow: var(--theme-theme-card-box-shadow);
     box-shadow: var(--theme-theme-card-box-shadow);
     height: var(--theme-topbar-height);
@@ -19618,7 +19618,7 @@ html[data-bs-theme=dark] #light-dark-mode .mode-light-moon {
 
 html[data-menu-color=light][data-topbar-color=dark] .sidenav-menu .logo,
 html[data-menu-color=light][data-topbar-color=gradient] .sidenav-menu .logo {
-    background: #193985;
+    background: #000930;
     width: calc(100% + 1px)
 }
 
